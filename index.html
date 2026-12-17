@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Andrew Tabb | Video Game Programmer</title>
+  <meta
+    name="description"
+    content="Portfolio of Andrew Tabb, a Video Game Programmer from Berkshire, England specialising in Unity, C#, and Unreal Engine."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#about" class="brand" aria-label="Andrew Tabb Home">
+        <span class="brand-name">Andrew Tabb</span>
+        <span class="brand-divider" aria-hidden="true">|</span>
+        <span class="brand-role">Video Game Programmer</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#featured" class="nav-link">Featured</a>
+        <a href="#other" class="nav-link">Other Projects</a>
+        <a href="mailto:aatabb@virginmedia.com" class="nav-link">Contact</a>
+        <a
+          href="assets/Andrew_Tabb_Resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-link nav-cta"
+        >
+          Résumé
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- About Me / Hero Section -->
+    <section class="section section-about" id="about">
+      <div class="container about-container">
+        <div class="eyebrow-badges">
+          <span class="tech-pill">Unity &amp; C#</span>
+          <span class="tech-pill">Unreal Engine &amp; C++</span>
+          <span class="tech-pill">First-Class BA (Hons)</span>
+        </div>
+
+        <h1 class="section-title">About Me</h1>
+        <div class="title-bar" aria-hidden="true"></div>
+
+        <div class="about-copy">
+          <p>
+            Hey there, I'm Andrew, a games programmer from Berkshire, England. I specialise in
+            Unity and C#, and my First-Class BA Degree in Games Design and Development has given me
+            the generalist skills I need to understand the full development process. I seek out new
+            opportunities to learn and build my skills, ensuring I have at least one project on the
+            go at all times.
+          </p>
+          <p>
+            Currently, I am enrolled on a skills bootcamp under the guidance of industry experts
+            where we are creating a 3D action platformer inside Unreal Engine as a team of 5.
+          </p>
+        </div>
+
+        <div class="social-row" aria-label="Social and contact links">
+          <a
+            href="https://github.com/MrPlatPenguin"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn"
+            aria-label="GitHub"
+            title="GitHub"
+          >
+            <img src="assets/icons/github.png" alt="" />
+            <span>GitHub</span>
+          </a>
+          <a
+            href="https://mrplatpenguin.itch.io/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn"
+            aria-label="Itch.io"
+            title="Itch.io"
+          >
+            <img src="assets/icons/itch.png" alt="" />
+            <span>Itch.io</span>
+          </a>
+          <a
+            href="mailto:aatabb990@gmail.com"
+            class="social-btn"
+            aria-label="Email"
+            title="Email (aatabb990@gmail.com)"
+          >
+            <img src="assets/icons/email.png" alt="" />
+            <span>Email</span>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/andrew-tabb-08085a286/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn"
+            aria-label="LinkedIn"
+            title="LinkedIn"
+          >
+            <img src="assets/icons/linkedin.png" alt="" />
+            <span>LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section section-featured" id="featured">
+      <div class="sticky-banner">
+        <h2>Featured Projects</h2>
+      </div>
+
+      <div class="container featured-list">
+        <!-- 1. Gregg: Tower Defence -->
+        <article class="featured-card">
+          <div class="featured-info">
+            <div class="card-header">
+              <h3>Gregg: Tower Defence</h3>
+              <p class="card-subtitle">Survival Tower Defence</p>
+              <div class="card-bar" aria-hidden="true"></div>
+            </div>
+
+            <p class="card-desc">
+              I worked alongside three ex-classmates, turned colleagues, to create and release our
+              first full title. This project was designed to take our experience from previous
+              projects and University and apply our skills to building our first game that we can
+              be proud of. I was the lead programmer for the project and enjoyed putting my skills to
+              the test whilst continuing to learn as I go.
+            </p>
+
+            <div class="features-block">
+              <h4>Spotlighted features I created:</h4>
+              <ul>
+                <li>Procedural map generation using custom Voronoi noise.</li>
+                <li>Structure building system.</li>
+                <li>Structure AI using Quad-trees to optimise performance.</li>
+                <li>Resource gathering system.</li>
+                <li>Game data save/load system.</li>
+              </ul>
+            </div>
+
+            <div class="card-links">
+              <a
+                href="https://github.com/MrPlatPenguin/GreggTowerDefence"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-pill"
+              >
+                <img src="assets/icons/github.png" alt="" />
+                <span>GitHub</span>
+              </a>
+              <a
+                href="https://store.steampowered.com/app/2655130/Gregg_Tower_Defence/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-pill"
+              >
+                <img src="assets/icons/steam.png" alt="" />
+                <span>Steam</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="carousel" data-carousel aria-label="Gregg: Tower Defence screenshots">
+            <div class="carousel-viewport">
+              <div class="carousel-track">
+                <img src="assets/projects/gregg/1.png" alt="Gregg: Tower Defence gameplay 1" loading="lazy" />
+                <img src="assets/projects/gregg/2.png" alt="Gregg: Tower Defence gameplay 2" loading="lazy" />
+                <img src="assets/projects/gregg/3.png" alt="Gregg: Tower Defence gameplay 3" loading="lazy" />
+                <img src="assets/projects/gregg/4.png" alt="Gregg: Tower Defence gameplay 4" loading="lazy" />
+                <img src="assets/projects/gregg/5.png" alt="Gregg: Tower Defence gameplay 5" loading="lazy" />
+                <img src="assets/projects/gregg/6.png" alt="Gregg: Tower Defence gameplay 6" loading="lazy" />
+              </div>
+              <button class="carousel-btn prev" type="button" aria-label="Previous screenshot">&#10094;</button>
+              <button class="carousel-btn next" type="button" aria-label="Next screenshot">&#10095;</button>
+              <span class="carousel-counter" aria-live="polite">1 / 6</span>
+            </div>
+            <div class="carousel-dots" role="tablist" aria-label="Slide pagination"></div>
+          </div>
+        </article>
+
+        <!-- 2. The Adventures of Sir Gnomeselot (alternating) -->
+        <article class="featured-card featured-card--reverse">
+          <div class="featured-info">
+            <div class="card-header">
+              <h3>The Adventures of Sir Gnomeselot</h3>
+              <p class="card-subtitle">Action Platformer</p>
+              <div class="card-bar" aria-hidden="true"></div>
+            </div>
+
+            <p class="card-desc">
+              Desiring to push and expand my skills I signed up for an industry-led bootcamp run by
+              industry professionals who trained us using their experience of game development. The
+              bootcamp began with 4 weeks of training courses to prepare us for our 12 week
+              project. We were split into groups of 5 consisting of a programmer, designer and 3
+              artists. We followed a brief to create the design for our game and worked as a team
+              using Unreal Engine.
+            </p>
+
+            <div class="features-block">
+              <h4>Spotlighted features I created:</h4>
+              <ul>
+                <li>Bespoke character controller in C++ to fit our design needs exactly.</li>
+                <li>Combat system using a combination of Blueprints and C++.</li>
+                <li>Progression system to save and load player story progress.</li>
+                <li>Interactive dialogue with designer-friendly implementation.</li>
+              </ul>
+            </div>
+
+            <div class="card-links">
+              <a
+                href="https://github.com/MrPlatPenguin/The-AdventuresOfSirGnomeselot"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-pill"
+              >
+                <img src="assets/icons/github.png" alt="" />
+                <span>GitHub</span>
+              </a>
+              <a
+                href="https://mrplatpenguin.itch.io/the-adventures-of-sir-gnomeselot"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-pill"
+              >
+                <img src="assets/icons/itch.png" alt="" />
+                <span>Itch.io</span>
+              </a>
+              <a
+                href="https://mulberry-blob-32a.notion.site/The-Adventures-of-Sir-Gnomeselot-5ad11ee1299d4a57b5a04ddd4140dea0"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-pill"
+              >
+                <img src="assets/icons/notion.png" alt="" />
+                <span>Notion</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="carousel" data-carousel aria-label="The Adventures of Sir Gnomeselot screenshots">
+            <div class="carousel-viewport">
+              <div class="carousel-track">
+                <img src="assets/projects/gnomeselot/1.png" alt="Sir Gnomeselot screenshot 1" loading="lazy" />
+                <img src="assets/projects/gnomeselot/2.png" alt="Sir Gnomeselot screenshot 2" loading="lazy" />
+                <img src="assets/projects/gnomeselot/3.png" alt="Sir Gnomeselot screenshot 3" loading="lazy" />
+                <img src="assets/projects/gnomeselot/4.png" alt="Sir Gnomeselot screenshot 4" loading="lazy" />
+                <img src="assets/projects/gnomeselot/5.png" alt="Sir Gnomeselot screenshot 5" loading="lazy" />
+                <img src="assets/projects/gnomeselot/6.png" alt="Sir Gnomeselot screenshot 6" loading="lazy" />
+                <img src="assets/projects/gnomeselot/7.png" alt="Sir Gnomeselot screenshot 7" loading="lazy" />
+                <img src="assets/projects/gnomeselot/8.png" alt="Sir Gnomeselot screenshot 8" loading="lazy" />
+              </div>
+              <button class="carousel-btn prev" type="button" aria-label="Previous screenshot">&#10094;</button>
+              <button class="carousel-btn next" type="button" aria-label="Next screenshot">&#10095;</button>
+              <span class="carousel-counter" aria-live="polite">1 / 8</span>
+            </div>
+            <div class="carousel-dots" role="tablist" aria-label="Slide pagination"></div>
+          </div>
+        </article>
+
+        <!-- 3. The Lab Experiment -->
+        <article class="featured-card">
+          <div class="featured-info">
+            <div class="card-header">
+              <h3>The Lab Experiment</h3>
+              <p class="card-subtitle">VR Horror Game</p>
+              <div class="card-bar" aria-hidden="true"></div>
+            </div>
+
+            <p class="card-desc">
+              TLE was a uni assignment in which we were tasked to build a story-driven VR game inside
+              of Unity. We worked in pairs for this assignment and my main role was coding the
+              project. I developed an AI for the main enemy of the game, the player movement and
+              interaction with objects, and a trigger system that advanced the story as the player
+              progressed.
+            </p>
+
+            <div class="features-block">
+              <h4>Spotlighted features I created:</h4>
+              <ul>
+                <li>Adaptive enemy AI based on player behaviour.</li>
+                <li>An interactable smart-phone to keep all game information in-world.</li>
+                <li>Branching narrative with external dialogue writing tools.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="carousel" data-carousel aria-label="The Lab Experiment screenshots">
+            <div class="carousel-viewport">
+              <div class="carousel-track">
+                <img src="assets/projects/tle/1.png" alt="The Lab Experiment screenshot 1" loading="lazy" />
+                <img src="assets/projects/tle/2.png" alt="The Lab Experiment screenshot 2" loading="lazy" />
+                <img src="assets/projects/tle/3.png" alt="The Lab Experiment screenshot 3" loading="lazy" />
+                <img src="assets/projects/tle/4.png" alt="The Lab Experiment screenshot 4" loading="lazy" />
+                <img src="assets/projects/tle/5.png" alt="The Lab Experiment screenshot 5" loading="lazy" />
+                <img src="assets/projects/tle/6.png" alt="The Lab Experiment screenshot 6" loading="lazy" />
+                <img src="assets/projects/tle/7.png" alt="The Lab Experiment screenshot 7" loading="lazy" />
+                <img src="assets/projects/tle/8.png" alt="The Lab Experiment screenshot 8" loading="lazy" />
+              </div>
+              <button class="carousel-btn prev" type="button" aria-label="Previous screenshot">&#10094;</button>
+              <button class="carousel-btn next" type="button" aria-label="Next screenshot">&#10095;</button>
+              <span class="carousel-counter" aria-live="polite">1 / 8</span>
+            </div>
+            <div class="carousel-dots" role="tablist" aria-label="Slide pagination"></div>
+          </div>
+        </article>
+
+        <!-- 4. Synergy (alternating) -->
+        <article class="featured-card featured-card--reverse">
+          <div class="featured-info">
+            <div class="card-header">
+              <div class="title-with-badge">
+                <h3>Synergy</h3>
+                <span class="jam-badge" title="Created during a 1-week Game Jam">
+                  <img src="assets/icons/jam-synergy.png" alt="Game Jam" />
+                  <span>Game Jam</span>
+                </span>
+              </div>
+              <p class="card-subtitle">3D Puzzle Game</p>
+              <div class="card-bar" aria-hidden="true"></div>
+            </div>
+
+            <p class="card-desc">
+              Synergy is a duo project created in a week as part of an end-of-year wind-down
+              competition at uni. We were given one week to design a game using the GMTK game jam
+              keyword "Joined together". I coded Synergy from the mechanics that we co-designed and
+              worked to spec from the ideas that the level designer presented to me as he was
+              creating the level.
+            </p>
+
+            <div class="features-block">
+              <h4>Spotlighted features I created:</h4>
+              <ul>
+                <li>Multi-character controller.</li>
+                <li>Adaptive camera controller with multi-target focusing.</li>
+                <li>Designer-friendly interactable puzzle mechanics.</li>
+              </ul>
+            </div>
+
+            <div class="card-links">
+              <a
+                href="https://github.com/MrPlatPenguin/Synergy"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-pill"
+              >
+                <img src="assets/icons/github.png" alt="" />
+                <span>GitHub</span>
+              </a>
+              <a
+                href="https://mrplatpenguin.itch.io/synergy"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-pill"
+              >
+                <img src="assets/icons/itch.png" alt="" />
+                <span>Itch.io</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="carousel" data-carousel aria-label="Synergy screenshots">
+            <div class="carousel-viewport">
+              <div class="carousel-track">
+                <img src="assets/projects/synergy/1.gif" alt="Synergy gameplay GIF" loading="lazy" />
+                <img src="assets/projects/synergy/2.png" alt="Synergy screenshot 2" loading="lazy" />
+                <img src="assets/projects/synergy/3.png" alt="Synergy screenshot 3" loading="lazy" />
+                <img src="assets/projects/synergy/4.png" alt="Synergy screenshot 4" loading="lazy" />
+                <img src="assets/projects/synergy/5.png" alt="Synergy screenshot 5" loading="lazy" />
+                <img src="assets/projects/synergy/6.png" alt="Synergy screenshot 6" loading="lazy" />
+                <img src="assets/projects/synergy/7.png" alt="Synergy screenshot 7" loading="lazy" />
+              </div>
+              <button class="carousel-btn prev" type="button" aria-label="Previous screenshot">&#10094;</button>
+              <button class="carousel-btn next" type="button" aria-label="Next screenshot">&#10095;</button>
+              <span class="carousel-counter" aria-live="polite">1 / 7</span>
+            </div>
+            <div class="carousel-dots" role="tablist" aria-label="Slide pagination"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Other Projects Section -->
+    <section class="section section-other" id="other">
+      <div class="sticky-banner">
+        <h2>Other Projects</h2>
+      </div>
+
+      <div class="container other-grid">
+        <!-- Reaching Out -->
+        <article class="other-card">
+          <div class="other-card-top">
+            <h3>Reaching Out</h3>
+            <div class="other-links">
+              <a
+                href="https://mrplatpenguin.itch.io/reaching-out"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon-pill"
+                title="Play on Itch.io"
+                aria-label="Reaching Out on Itch.io"
+              >
+                <img src="assets/icons/itch.png" alt="" />
+              </a>
+            </div>
+          </div>
+          <div class="other-media">
+            <img
+              src="assets/projects/other/reaching-out.png"
+              alt="Reaching Out screenshot"
+              loading="lazy"
+              data-lightbox
+            />
+          </div>
+          <p class="other-desc">
+            Reaching Out is the beginnings of a passion project as part of my studio. I am the lead
+            programmer and main vision holder. The game aims to raise awareness for mental health
+            through impactful storytelling.
+          </p>
+        </article>
+
+        <!-- Three Frogs -->
+        <article class="other-card">
+          <div class="other-card-top">
+            <h3>Three Frogs</h3>
+            <div class="other-links">
+              <a
+                href="https://github.com/MrPlatPenguin/ThreeFrogs"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon-pill"
+                title="View on GitHub"
+                aria-label="Three Frogs on GitHub"
+              >
+                <img src="assets/icons/github.png" alt="" />
+              </a>
+              <a
+                href="https://mrplatpenguin.itch.io/three-frogs"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon-pill"
+                title="Play on Itch.io"
+                aria-label="Three Frogs on Itch.io"
+              >
+                <img src="assets/icons/itch.png" alt="" />
+              </a>
+            </div>
+          </div>
+          <div class="other-media">
+            <img
+              src="assets/projects/other/three-frogs.png"
+              alt="Three Frogs screenshot"
+              loading="lazy"
+              data-lightbox
+            />
+          </div>
+          <p class="other-desc">
+            Three Frogs is a small puzzle game in which you control three happy little frogs. This is
+            a solo project created as part of the GDG Game Jam 2024 with the theme "Collaborate".
+          </p>
+          <div class="other-footer">
+            <span class="jam-badge" title="GDG Game Jam 2024">
+              <img src="assets/icons/jam-three-frogs.png" alt="Game Jam" />
+              <span>GDG Game Jam 2024</span>
+            </span>
+          </div>
+        </article>
+
+        <!-- 2D Dynamic Camera Manager -->
+        <article class="other-card">
+          <div class="other-card-top">
+            <h3>2D Dynamic Camera Manager</h3>
+            <div class="other-links">
+              <a
+                href="https://github.com/MrPlatPenguin/2D-Dynamic-Camera-Manager"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon-pill"
+                title="View on GitHub"
+                aria-label="2D Dynamic Camera Manager on GitHub"
+              >
+                <img src="assets/icons/github.png" alt="" />
+              </a>
+              <a
+                href="https://mrplatpenguin.itch.io/2d-camera-controller"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon-pill"
+                title="View on Itch.io"
+                aria-label="2D Dynamic Camera Manager on Itch.io"
+              >
+                <img src="assets/icons/itch.png" alt="" />
+              </a>
+            </div>
+          </div>
+          <div class="other-media">
+            <img
+              src="assets/projects/other/camera-manager.png"
+              alt="2D Dynamic Camera Manager screenshot"
+              loading="lazy"
+              data-lightbox
+            />
+          </div>
+          <p class="other-desc">
+            This camera controller is a highly designer-friendly way to create camera constraints
+            for a 2D game. The system has the camera follow the white paths and smoothly transition
+            between them.
+          </p>
+        </article>
+
+        <!-- Turn Based Strategy -->
+        <article class="other-card">
+          <div class="other-card-top">
+            <h3>Turn Based Strategy</h3>
+          </div>
+          <div class="other-media">
+            <img
+              src="assets/projects/other/turn-based-strategy.png"
+              alt="Turn Based Strategy screenshot"
+              loading="lazy"
+              data-lightbox
+            />
+          </div>
+          <p class="other-desc">
+            This was a weekend project that I undertook to help me learn Unity. This is a turn-based
+            game in which the player has control over units and aims to destroy the other player's
+            base.
+          </p>
+        </article>
+
+        <!-- Procedural Map Generator -->
+        <article class="other-card">
+          <div class="other-card-top">
+            <h3>Procedural Map Generator</h3>
+          </div>
+          <div class="other-media">
+            <img
+              src="assets/projects/other/procedural-map.gif"
+              alt="Procedural Map Generator animation"
+              loading="lazy"
+              data-lightbox
+            />
+          </div>
+          <p class="other-desc">
+            As part of a university project I went above and beyond the spec and created a
+            procedural map generator that uses a constraint-solving algorithm I designed to fill the
+            map with tiles.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="year"></span> Andrew Tabb &middot; Video Game Programmer</p>
+      <div class="footer-links">
+        <a href="https://github.com/MrPlatPenguin" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://mrplatpenguin.itch.io/" target="_blank" rel="noopener noreferrer">Itch.io</a>
+        <a href="https://www.linkedin.com/in/andrew-tabb-08085a286/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:aatabb@virginmedia.com">Email</a>
+        <a href="assets/Andrew_Tabb_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé</a>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+    <button class="lightbox-nav prev" type="button" aria-label="Previous image">&#10094;</button>
+    <img class="lightbox-img" src="" alt="" />
+    <button class="lightbox-nav next" type="button" aria-label="Next image">&#10095;</button>
+    <div class="lightbox-caption"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
